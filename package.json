@@ -26,6 +26,7 @@
     "@napi-rs/canvas": "^0.1.58",
     "node-fetch": "^3.3.2",
     "pdfjs-dist": "^4.8.69",
+    "undici": "^7.16.0",
     "zod": "^3.23.8"
   },
   "devDependencies": {

@@ -1,4 +1,4 @@
-import fetch from 'node-fetch';
+import { fetch, EnvHttpProxyAgent } from 'undici';
 
 export interface FetchOptions {
   maxSizeBytes?: number;
@@ -32,6 +32,7 @@ export async function fetchPDFFromURL(url: string, options: FetchOptions = {}): 
       headers: {
         'User-Agent': 'Mozilla/5.0 (compatible; PDF-MCP-Server/1.0)',
       },
+      dispatcher: new EnvHttpProxyAgent(),
     });
 
     if (!response.ok) {
